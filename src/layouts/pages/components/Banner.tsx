@@ -10,9 +10,9 @@ function Banner() {
 					data-text='A room without books is like a body without a soul.'
 					className='banner-text display-5 fw-bold'
 				>
-					A room without books is like a body without a soul.
+					Đọc sách chính là hộ chiếu cho vô số cuộc phiêu lưu
 				</h3>
-				<p className=''>-- Marcus Tullius Cicero --</p>
+				<p className=''>Trịnh Hải Nam</p>
 				<Link to={"/search"}>
 					<button className='btn btn-primary btn-lg text-white float-end'>
 						Khám phá ngay

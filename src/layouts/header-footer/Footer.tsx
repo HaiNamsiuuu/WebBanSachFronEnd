@@ -19,7 +19,7 @@ function Footer() {
 					{/* <!-- Facebook --> */}
 					<a
 						className='btn btn-outline-light btn-floating m-1'
-						href='#!'
+						href='https://www.facebook.com/hai.nam.353246'
 						role='button'
 					>
 						<i className='fab fa-facebook-f'></i>
@@ -201,7 +201,7 @@ function Footer() {
 						<div className='col-lg-6 col-md-12'>
 							<iframe
 								title='map'
-								src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d979.7718648167253!2d106.71648955933027!3d10.804613354430936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3175293dceb22197%3A0x755bb0f39a48d4a6!2zVHLGsOG7nW5nIMSQ4bqhaSBI4buNYyBHaWFvIFRow7RuZyBW4bqtbiBU4bqjaSBUaMOgbmggUGjhu5EgSOG7kyBDaMOtIE1pbmggLSBDxqEgc-G7nyAx!5e0!3m2!1svi!2s!4v1699964965789!5m2!1svi!2s'
+								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3833.453693606541!2d108.1575217!3d16.0492916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31421938d61a3ce5%3A0x29d80f3ebbdcb44a!2zRMawxqFpIEjhu41jIER1eSBUw6puIEjDsmEgS2jhuqFuaCBOYW0!5e0!3m2!1svi!2s!4v1727976000000!5m2!1svi!2s"
 								width='500'
 								height='200'
 								style={{ border: 0 }}
@@ -221,7 +221,7 @@ function Footer() {
 				className='text-center p-3'
 				style={{ backgroundColor: "rgba(0, 0, 0, 0.2)" }}
 			>
-				© 2023 Copyright
+				© 2025 Copyright
 				<span className='text-white text-decoration-underline'>
 					{" "}
 					pezoiks1
